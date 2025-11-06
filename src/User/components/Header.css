@@ -1,0 +1,250 @@
+/* Reset và Base Styles (Giữ nguyên) */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: sans-serif;
+    color: #333;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 0 15px;
+    display: flex;
+    align-items: center;
+}
+
+/* ------------------- */
+/* Top Bar Styles */
+/* ------------------- */
+.top-bar {
+    background-color: #fff;
+    border-bottom: 1px solid #eee;
+    font-size: 13px;
+    padding: 8px 0;
+    color: #666;
+}
+
+.top-bar .container {
+    justify-content: space-between;
+}
+
+.top-links {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.top-link, .dropdown-trigger {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    padding: 2px 5px;
+}
+
+/* Căn chỉnh icon Font Awesome trong top bar */
+.top-links i {
+    margin-right: 5px;
+    font-size: 14px;
+}
+/* Giảm kích thước icon chevron/angle down */
+.top-links .fa-chevron-down {
+    margin-left: 3px;
+    margin-right: 0;
+    font-size: 8px;
+}
+
+
+/* ------------------- */
+/* Header Main Styles */
+/* ------------------- */
+.header-main {
+    padding: 20px 0;
+    background-color: #fff;
+}
+
+.header-main .container {
+    justify-content: space-between;
+    gap: 20px;
+}
+
+/* Logo */
+.logo {
+    display: flex;
+    align-items: center;
+    font-size: 24px;
+    font-weight: bold;
+    color: #007bff;
+    gap: 5px;
+}
+/* Wrapper cho icon logo để tạo hiệu ứng nền */
+.logo-icon-wrapper {
+    background-color: #007bff;
+    border-radius: 5px;
+    padding: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 5px;
+}
+
+.logo-icon {
+    font-size: 24px; /* Kích thước icon bên trong */
+    color: white; /* Màu icon bên trong */
+    line-height: 1;
+}
+
+.logo span {
+    color: #333;
+    font-weight: normal;
+}
+.logo-icon-wrapper + span { /* Style cho chữ 'FleetCart' */
+    color: #007bff;
+    font-weight: bold;
+}
+
+.menu-nav {
+  color: #007bff;
+  opacity: 0.8;
+}
+/* Search Bar */
+.search-bar {
+    display: flex;
+    flex-grow: 1;
+    max-width: 1000px;
+    border: 1px solid #ddd; /* Dùng viền nhạt hơn cho input */
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.search-bar input[type="text"] {
+    flex-grow: 1;
+    padding: 10px 15px;
+    border: none;
+    outline: none;
+    font-size: 15px;
+    background-color: #f7f7f7;
+}
+
+.search-category-dropdown {
+    display: flex;
+    align-items: center;
+    padding: 0 15px;
+    background-color: #f7f7f7;
+    border-left: 1px solid #ddd;
+    cursor: pointer;
+    font-size: 14px;
+    white-space: nowrap;
+    color: #555;
+}
+/* Icon trong dropdown tìm kiếm */
+.search-category-dropdown .fa-angle-down {
+    margin-left: 5px;
+    font-size: 10px;
+}
+
+
+/* Nút Tìm kiếm */
+.search-button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+
+    /* Điều chỉnh padding để tạo hình vuông và đồng bộ chiều cao */
+    padding: 12px 18px;
+
+    cursor: pointer;
+    font-size: 20px; /* Kích thước icon lớn hơn */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    /* TẠO BO GÓC LỚN HƠN cho nút (rõ rệt hơn trong ảnh) */
+    border-radius: 7px;
+    line-height: 1;
+}
+
+/* Utility Icons */
+.utility-icons {
+    display: flex;
+    gap: 20px;
+}
+
+.icon-link {
+    position: relative;
+    font-size: 20px;
+    padding: 5px;
+    color: #666; /* Màu icon nhạt hơn */
+}
+
+.badge {
+    position: absolute;
+    top: -5px;
+    right: -10px; /* Di chuyển sang phải nhiều hơn */
+    background-color: #dc3545;
+    color: white;
+    border-radius: 50%;
+    padding: 2px 5px;
+    font-size: 10px;
+    line-height: 1;
+    min-width: 18px;
+    text-align: center;
+    border: 1px solid white; /* Thêm viền trắng như trong ảnh */
+}
+
+/* ------------------- */
+/* Navigation Bar Styles */
+/* ------------------- */
+.navigation-bar {
+    background-color: #fff;
+    border-top: 1px solid #eee;
+    border-bottom: 1px solid #eee;
+}
+
+.navigation-bar .container {
+    justify-content: flex-start;
+}
+
+.all-categories-button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 16px;
+    font-weight: 400;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    white-space: nowrap;
+    border-radius: 10px;
+}
+/* Icon menu trong nút ALL CATEGORIES */
+.all-categories-button .fa-bars {
+    font-size: 18px;
+}
+.menu-icon {
+  color: white;     /* xám nhạt */
+  opacity: 0.7;    /* giảm độ đậm */
+}
+.nav-links {
+    display: flex;
+    gap: 25px;
+    margin-left: 20px;
+}
+
+.nav-link {
+    padding: 15px 0;
+    font-weight: 500;
+    color: #333;
+    font-size: 15px;
+}
